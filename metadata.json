@@ -1,0 +1,8 @@
+{
+  "name": "VozStudio",
+  "description": "Estudio de producción de audio realista paso a paso para locución, diálogo y guiones en serie.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
